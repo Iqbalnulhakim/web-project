@@ -1,0 +1,7 @@
+{
+  "hosting": {
+    "site": "web-project-6ee9c-dad63",
+    "public": "./",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
+  }
+}
